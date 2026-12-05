@@ -18,8 +18,8 @@ node skills/live-recording-desk/scripts/studio.cjs
 
 ## 热点监控工作台
 
-音乐、话题、视频和 AI 资讯各占一栏。日报保留采集时间、原始来源和往期日期，AI 资讯来自 AIHOT 首页精选。需要 Python 3.9+ 和网络。安装技能后说“跑一份今天的热点日报，单列 AI 资讯”，也可以按[采集与发布说明](skills/music-hotspot-workbench/SKILL.md)运行脚本。
+音乐、话题、视频和 AI 资讯各占一栏。日报保留采集时间、原始来源和往期日期，AI 资讯来自 AIHOT 首页精选。需要 Python 3.9+ 和网络。安装技能后说“跑一份今天的热点日报，单列 AI 资讯”，也可以按[采集与发布说明](skills/yifan-pixel-hotspot-workbench/SKILL.md)运行脚本。
 
 ## 在 WorkBuddy 中使用
 
-从[版本下载页](https://github.com/mzwmw2v484-commits/live-hotspot-workbenches/releases/latest)下载 `live-recording-desk.zip` 或 `music-hotspot-workbench.zip`。在 WorkBuddy 桌面端打开「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」，选择对应 ZIP。直播录制台需要在有图形界面的本地 Mac 上运行。
+从[版本下载页](https://github.com/mzwmw2v484-commits/live-hotspot-workbenches/releases/latest)下载 `live-recording-desk.zip` 或 `yifan-pixel-hotspot-workbench.zip`。在 WorkBuddy 桌面端打开「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」，选择对应 ZIP。直播录制台需要在有图形界面的本地 Mac 上运行。

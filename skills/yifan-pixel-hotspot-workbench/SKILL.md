@@ -1,5 +1,5 @@
 ---
-name: "music-hotspot-workbench"
+name: "yifan-pixel-hotspot-workbench"
 display_name: "热点监控工作台"
 display_name_en: "Music and Trends Workbench"
 description: "当用户想追踪音乐、全网话题、热门视频或 AI 资讯时，生成带日期归档的像素风工作台。"
@@ -7,7 +7,7 @@ description_zh: "当用户想追踪音乐、全网话题、热门视频或 AI �
 description_en: "Build a dated pixel-art dashboard for music charts, trending topics, videos and AI news."
 examples_zh: ["跑一份今天的热点日报，单列 AI 资讯。"]
 examples_en: ["Build today’s trends dashboard with a separate AI news section."]
-version: "1.0.0"
+version: "1.0.1"
 author: "mzwmw2v484-commits"
 ---
 
